@@ -1,0 +1,4 @@
+[package]
+name = "coraz7-leon-rs"
+edition = "2021"
+version = "0.1.0"
